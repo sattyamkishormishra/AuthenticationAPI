@@ -1,0 +1,88 @@
+# Build results
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio 2015/2017 cache/options directory
+.vs/
+# Uncomment if you have tasks that create output files, e.g. launchSettings.json
+# .vs/
+
+# Visual Studio code
+.vscode/
+
+# User-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# .NET Core
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# NuGet packages
+*.nupkg
+# The packages folder can be ignored because of PackageRestore
+**/[Pp]ackages/*
+# except build/, which is used as an MSBuild target.
+!**/[Pp]ackages/build/
+# Uncomment if you have analyzer results
+# [Aa]nalysisResults/
+# NuGet
+*.packages.cache
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+.vs/
+
+# .NET Core
+project.lock.json
+project.fragment.lock.json
+
+# Chutzpah Test files
+_Chutzpah*
+
+# Test results
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+
+# Transitive output
+*.DotSettings.user
+
+# .NET 8+ specific
+*.pubxml
+*.publishproj
+
+# NuGet
+*.nupkg
+
+# Rider
+.idea/
+
+# Azure Pipelines
+.azurepipelines/
+
+# GitHub Actions
+.github/
